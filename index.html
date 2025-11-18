@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+     <button class="theme-toggle" id="themeToggle">🌙</button>
+    <h1>Tip Calculator</h1>
+    <div class="container">
+        <div class="input-group">
+            <label for="billAmount">Bill Amount ($)</label>
+            <input type="number" id="billAmount" placeholder="0.00" min="0" step="0.01">
+            <div class="error" id="billError"></div>
+        </div>
+        <div class="input-group">
+            <label for="numPeople">Number of People</label>
+            <input type="number" id="numPeople" placeholder="1" min="1">
+            <div class="error" id="peopleError"></div>
+        </div>
+        <div class="input-group">
+            <label>Tip Percentage</label>
+            <div class="tip-buttons">
+                <button class="tip-btn" data-tip="5">5%</button>
+                <button class="tip-btn" data-tip="10">10%</button>
+                <button class="tip-btn" data-tip="15">15%</button>
+                <button class="tip-btn" data-tip="20">20%</button>
+            </div>
+            <div class="custom-tip">
+                <input type="number" id="customTip" placeholder="Custom %" min="0" max="100">
+            </div>
+        </div>
+        <div class="results">
+            <div class="result-card">
+                <h3>Tip per Person</h3>
+                <div class="amount" id="tipPerPerson">$0.00</div>
+            </div>
+            <div class="result-card">
+                <h3>Total per Person</h3>
+                <div class="amount" id="totalPerPerson">$0.00</div>
+            </div>
+        </div>
+        <div class="buttons">
+            <button class="reset-btn" id="resetBtn">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
